@@ -1,3 +1,32 @@
+## 2026-11-30
+
+### Shipped
+
+- Added a dependency-free [Database Migration Evidence Reviewer validator](database-migration-evidence-reviewer-validator.md), fully synthetic fixture, and ten acceptance tests for the [project plan](../ideas/ai-database-migration-evidence-reviewer.md).
+- The validator requires one target environment, source-linked lower-case SHA-256 evidence, schema snapshot provenance, a non-executable-SQL marker, an explicitly undecided rehearsal record, and a rollback trigger, owner and approval reference.
+- It rejects mixed environments, unknown or duplicate evidence, missing snapshots, executable SQL markers, token/connection-string-like text, and migration-complete claims.
+
+### Verification
+
+- `node validate-migration-evidence.mjs fixtures/migration.synthetic.json`: returned `VALID_FOR_HUMAN_REVIEW_ONLY dmr_orders_status_staging_20261130 / staging / 4 evidence items`.
+- `node test/test.mjs`: 10 acceptance tests passed.
+
+### Evidence boundary
+
+- The fixture and tests are synthetic only.
+- No database, schema, SQL, backup, rehearsal, migration, rollback, production data or credentials were read, changed or executed.
+
+### Weekly snapshot
+
+- ai-project-ideas: 1 star, 0 forks, 3 open issues, 0 open pull requests.
+- awesome-embodied-ai-cn: 5 stars, 0 forks, 2 open issues, 0 open pull requests.
+- Snapshot source: GitHub repository API checked 2026-11-27; issue/PR state rechecked 2026-11-30.
+
+### Next
+
+- Add JSON Schema and time-window fixtures before considering an explicit local selected-file importer.
+- Keep database access, migration execution, backup, rollback and risk acceptance human-controlled.
+
 ## 2026-11-25
 
 ### Shipped
