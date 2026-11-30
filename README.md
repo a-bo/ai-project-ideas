@@ -52,7 +52,7 @@
 
 完整索引：[ideas/index.md](ideas/index.md)
 
-## Weekly Updates
+## Weekly Updates\n- 2026-11-30:\n  - 为 [AI Database Migration Evidence Reviewer](ideas/ai-database-migration-evidence-reviewer.md) 新增可运行的[离线结构校验器](docs/database-migration-evidence-reviewer-validator.md)、完全合成 fixture 与 10 个验收测试。\n  - 仅允许单环境、可回链 evidence、来源快照和 `recorded_not_decided` 演练记录；拒绝跨环境、可执行 SQL 标记、疑似凭证及“迁移完成”结论。\n  - 新增[中文短帖](content/2026-11-30-database-migration-evidence-validator.md)；仅运行合成测试，未连接数据库、读取 schema 或执行 SQL。\n
 - 2026-11-25:
   - 新增完整项目方案 [AI Database Migration Evidence Reviewer](ideas/ai-database-migration-evidence-reviewer.md)：将操作者导入的迁移意图、schema 摘要、影响清单、演练与回退准备分为可回查事实、阻断项、待确认问题和人工动作。
   - 覆盖只读 MVP 边界、模块、JSON 数据结构、9 步实现顺序与 A01–A10 验收标准；默认不连接数据库、不生成/执行 SQL、不创建备份，也不宣告迁移安全或完成。
