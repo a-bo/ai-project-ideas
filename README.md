@@ -124,6 +124,13 @@
   - 补充周更节奏说明
   - 新增周更记录文档：[docs/weekly-updates.md](docs/weekly-updates.md)
 
+## Weekly Updates
+
+- 2026-12-07:
+  - 新增完整项目方案 [AI Feedback-to-Experiment Planner](ideas/ai-feedback-to-experiment-planner.md)：将操作者导入的脱敏反馈分为可回查观察、候选主题、反证/覆盖缺口、可证伪假设和默认未审批的实验草案。
+  - 覆盖本地导入边界、PII 门禁、模块、JSON 数据结构、8 步实现顺序与 A01–A10 验收标准；不连接客服、CRM、埋点、A/B 平台或 feature flag。
+  - 新增[中文短帖](content/2026-12-07-feedback-to-experiment-planner.md)；本次是设计文档，未导入真实反馈、调用模型、联系用户、创建实验或得到产品指标结论。
+
 ## 精选项目
 
 ### 1. AI GitHub Profile Maker
