@@ -71,3 +71,4 @@
 | [AI Customer Interview Synthesizer](ai-customer-interview-synthesizer.md) | 从用户访谈中提炼痛点、需求和产品机会 | 中等 |
 | [AI Compliance Doc Diff Checker](ai-compliance-doc-diff-checker.md) | 比对制度或合同变更并解释潜在风险 | 中等偏上 |
 | [AI Sales Call Objection Mapper](ai-sales-call-objection-mapper.md) | 提炼客户异议、丢单原因和跟进话术 | 中等 |
+| [AI Feedback-to-Experiment Planner](ai-feedback-to-experiment-planner.md) | 将脱敏反馈整理为主题、假设和人工审核的实验草案 | 中等 |
