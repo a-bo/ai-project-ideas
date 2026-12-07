@@ -79,3 +79,10 @@ MVP:
 分析销售通话或跟进记录，自动提炼客户异议、丢单原因和可复用的话术改进建议。
 
 详情：[ai-sales-call-objection-mapper.md](ai-sales-call-objection-mapper.md)
+
+
+## AI Feedback-to-Experiment Planner
+
+把操作者导入的脱敏反馈整理为可回链观察、候选主题、反证、可证伪假设与默认未审批的实验草案；MVP 不读取线上反馈系统、不联系用户、不创建实验或改动 feature flag。
+
+详情：[ai-feedback-to-experiment-planner.md](ai-feedback-to-experiment-planner.md)
