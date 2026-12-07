@@ -1,3 +1,27 @@
+## 2026-12-07
+
+### Shipped
+
+- Added the complete [AI Feedback-to-Experiment Planner](../ideas/ai-feedback-to-experiment-planner.md) plan and its [Chinese short post](../content/2026-12-07-feedback-to-experiment-planner.md).
+- The local-first MVP separates source-linked observations, candidate themes, counterexamples/coverage gaps, falsifiable hypotheses and human-approved experiment drafts.
+- Defined import/PII boundaries, six modules, a normalized JSON record, eight implementation steps and A01–A10 acceptance conditions.
+
+### Evidence boundary
+
+- This is a documentation plan, not a feedback system or experiment platform.
+- No real feedback, customer identity, CRM, support platform, analytics, model API, outreach, experiment, feature flag or product metric was read, changed or executed.
+
+### Weekly snapshot
+
+- ai-project-ideas: 1 star, 0 forks, 3 open issues, 0 open pull requests.
+- awesome-embodied-ai-cn: 5 stars, 1 fork, 2 ordinary open issues, 1 unrelated open pull request.
+- Snapshot source: repository state checked 2026-12-07; historical star/fork figures last verified 2026-12-02.
+
+### Next
+
+- Add fully synthetic A01–A10 fixtures and an offline validator before considering any explicit local-file import.
+- Keep feedback access, outreach, experiment execution, rollout and priority decisions human-controlled.
+
 ## 2026-11-30
 
 ### Shipped
