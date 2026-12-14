@@ -159,4 +159,6 @@ feedback-experiment-planner/
 
 ## 当前状态
 
+2026-12-14 已新增[离线记录校验器](../docs/feedback-to-experiment-planner-validator.md)、完全合成 fixture 与 10 个验收测试。它只检查 JSON review 记录的脱敏、来源回链、反证/覆盖未知、假设和 `draft` 边界；不导入真实反馈或创建实验。
+
 本文是可实施的项目设计，不是已运行应用。尚未导入真实反馈、调用模型、连接客服/CRM/埋点系统、联系用户、创建实验、修改 feature flag，或得到任何产品指标结论。
