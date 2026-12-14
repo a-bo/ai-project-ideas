@@ -1,3 +1,20 @@
+## 2026-12-14
+
+### Shipped
+
+- Added the zero-dependency [Feedback-to-Experiment Planner offline validator](feedback-to-experiment-planner-validator.md), a fully synthetic fixture, 10 acceptance tests and a [Chinese short post](../content/2026-12-14-feedback-experiment-validator.md).
+- The validator requires an operator redaction confirmation, bounded source window and traceable feedback → theme → hypothesis → draft links. It rejects common PII/token patterns, unknown references, non-unknown coverage, approved experiments and unsupported outcome claims.
+
+### Verified
+
+- Node.js syntax check passed.
+- The synthetic fixture returned `VALID_FOR_HUMAN_REVIEW_ONLY feedback_invoice_20261214 / 2 feedback items`.
+- 10 acceptance tests passed.
+
+### Boundary
+
+- No real feedback, local business files, CRM, support system, analytics system, model API, outreach, experiment, feature flag or product metric was accessed or changed.
+
 ## 2026-12-07
 
 ### Shipped
