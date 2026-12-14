@@ -126,6 +126,11 @@
 
 ## Weekly Updates
 
+- 2026-12-14:
+  - 为 [AI Feedback-to-Experiment Planner](ideas/ai-feedback-to-experiment-planner.md) 新增[离线记录校验器](docs/feedback-to-experiment-planner-validator.md)、完全合成 fixture 和 10 个验收测试。
+  - 强制保留脱敏确认、来源时间窗、主题反证与覆盖未知；拒绝敏感文本、未知引用、未审批实验和无来源的“已验证/提升”结论。
+  - 新增[中文短帖](content/2026-12-14-feedback-experiment-validator.md)；仅运行合成数据校验，未导入真实反馈、访问 CRM/客服/埋点或创建实验。
+
 - 2026-12-07:
   - 新增完整项目方案 [AI Feedback-to-Experiment Planner](ideas/ai-feedback-to-experiment-planner.md)：将操作者导入的脱敏反馈分为可回查观察、候选主题、反证/覆盖缺口、可证伪假设和默认未审批的实验草案。
   - 覆盖本地导入边界、PII 门禁、模块、JSON 数据结构、8 步实现顺序与 A01–A10 验收标准；不连接客服、CRM、埋点、A/B 平台或 feature flag。
