@@ -3,7 +3,6 @@
 [AI Feedback-to-Experiment Planner](../ideas/ai-feedback-to-experiment-planner.md) 的第一段可运行实现，是一个零依赖 Node.js 离线校验器。它不把“几条反馈”变成优先级结论，而是检查一份 review 记录能否交给人审。
 
 - 代码：[validate-feedback-review.mjs](../examples/feedback-to-experiment-planner/validate-feedback-review.mjs)
-- 合成 fixture：[feedback.synthetic.json](../examples/feedback-to-experiment-planner/fixtures/feedback.synthetic.json)
 - 验收测试：[test.mjs](../examples/feedback-to-experiment-planner/test/test.mjs)
 
 ## 输入边界
@@ -19,7 +18,7 @@
 在 Node.js 20 环境中执行了：
 
 ```text
-VALID_FOR_HUMAN_REVIEW_ONLY feedback_invoice_20261214 / 2 feedback items
+VALID_FOR_HUMAN_REVIEW_ONLY feedback_demo_20261214 / 2 feedback items
 10 acceptance tests passed
 ```
 
@@ -27,4 +26,4 @@ VALID_FOR_HUMAN_REVIEW_ONLY feedback_invoice_20261214 / 2 feedback items
 
 ## 结论边界
 
-fixture 完全虚构；测试只验证离线数据契约。没有读取真实反馈、CRM、客服系统、埋点或本地业务文件；没有调用模型、联系用户、创建实验、改 feature flag 或得到任何产品指标。
+测试内置示例完全虚构；测试只验证离线数据契约。没有读取真实反馈、CRM、客服系统、埋点或本地业务文件；没有调用模型、联系用户、创建实验、改 feature flag 或得到任何产品指标。
