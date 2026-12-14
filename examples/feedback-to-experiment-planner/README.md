@@ -7,11 +7,10 @@
 需要 Node.js 20+：
 
 ```bash
-node validate-feedback-review.mjs fixtures/feedback.synthetic.json
 node test/test.mjs
 ```
 
-已包含的 fixture 是虚构的两条发票入口反馈。它不代表真实用户、需求、样本量、实验或业务结论。
+验收测试内置最小的完全虚构示例，不代表真实用户、需求、样本量、实验或业务结论。
 
 ## 会校验什么
 
