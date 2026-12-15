@@ -1,3 +1,26 @@
+## 2026-12-15
+
+### Shipped
+
+- Added the complete [AI Architecture Decision Record Reviewer](../ideas/ai-architecture-decision-record-reviewer.md) plan and its [Chinese short post](../content/2026-12-15-architecture-decision-reviewer.md).
+- The proposed local-first MVP turns operator-selected ADR / RFC material and declared impact lists into pointer-backed observations, unverified declarations, conflicts, gaps, questions and default-not-approved manual actions.
+- Defined import boundaries, seven modules, a normalized JSON record, nine implementation steps and A01–A10 acceptance conditions.
+
+### Evidence boundary
+
+- This is a documentation plan, not an architecture approval system.
+- No real ADR/RFC, private repository, documentation system, model API, approval, ticket, code change, dependency scan, compatibility validation or rollout was read, created, changed or executed.
+
+### Weekly snapshot
+
+- ai-project-ideas: 3 open issues, 0 open pull requests.
+- Snapshot source: GitHub connector, checked 2026-12-15. The available repository listing exposes the long-standing description conflict: repository metadata says 100+ while README says 35+; content authorization cannot change repository metadata.
+
+### Next
+
+- Implement a zero-dependency offline validator using fully synthetic ADR text and A01–A10 acceptance fixtures before considering any explicit local-file importer.
+- Keep source selection, architectural approval, ticket creation and all changes human-controlled.
+
 ## 2026-12-14
 
 ### Shipped
