@@ -4,6 +4,7 @@
 
 | 日期 | 主题 | 对应成果 |
 | --- | --- | --- |
+| 2026-12-15 | [架构决策助手不该替你拍板：先交一份可回查的 review 包](2026-12-15-architecture-decision-reviewer.md) | [AI Architecture Decision Record Reviewer 项目方案](../ideas/ai-architecture-decision-record-reviewer.md) |
 | 2026-12-14 | [做反馈助手的第一段代码：先拒绝“需求已验证”](2026-12-14-feedback-experiment-validator.md) | [离线记录校验器](../docs/feedback-to-experiment-planner-validator.md) |
 | 2026-12-07 | [别让 AI 把三条反馈写成“用户都想要”](2026-12-07-feedback-to-experiment-planner.md) | [AI Feedback-to-Experiment Planner 项目方案](../ideas/ai-feedback-to-experiment-planner.md) |
 | 2026-11-30 | [数据库迁移 review 的第一段代码：先验证“证据能不能被审”](2026-11-30-database-migration-evidence-validator.md) | [合成记录校验器](../docs/database-migration-evidence-reviewer-validator.md) |
