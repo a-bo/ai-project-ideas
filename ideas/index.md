@@ -16,6 +16,7 @@
 | [AI API Contract Drift Reviewer](ai-api-contract-drift-reviewer.md) | 用可回查的契约变化与人工复查项准备 API 升级 | 中等 |
 | [AI Feature Flag Rollout Reviewer](ai-feature-flag-rollout-reviewer.md) | 用配置、计划和观测证据准备人工灰度 review | 中等 |
 | [AI Database Migration Evidence Reviewer](ai-database-migration-evidence-reviewer.md) | 用快照、影响和回退证据准备人工迁移 review | 中等偏上 |
+| [AI Architecture Decision Record Reviewer](ai-architecture-decision-record-reviewer.md) | 用来源证据、冲突和缺口准备默认未批准的架构决策复查包 | 中等偏上 |
 | [AI README Generator](ai-readme-generator.md) | 根据仓库代码自动生成高质量 README | 中等 |
 | [AI Commit Assistant](ai-commit-assistant.md) | 根据 diff 生成规范 Commit Message 和变更说明 | 简单 |
 
