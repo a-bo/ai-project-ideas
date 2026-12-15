@@ -73,3 +73,9 @@
 把本地导入的迁移意图、schema 摘要、影响清单、演练与回退准备拆成可回查事实、阻断项、待人工确认问题和人工动作；MVP 不连接数据库、不执行 SQL。
 
 详情：[ai-database-migration-evidence-reviewer.md](ai-database-migration-evidence-reviewer.md)
+
+## 13. AI Architecture Decision Record Reviewer
+
+把操作者导入的 ADR / RFC、变更摘要和影响清单整理为 evidence-first 的人工复查包；MVP 不读取私有文档、不替人批准决策或执行变更。
+
+详情：[ai-architecture-decision-record-reviewer.md](ai-architecture-decision-record-reviewer.md)
