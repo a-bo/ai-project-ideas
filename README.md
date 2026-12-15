@@ -126,6 +126,11 @@
 
 ## Weekly Updates
 
+- 2026-12-15:
+  - 新增完整项目方案 [AI Architecture Decision Record Reviewer](ideas/ai-architecture-decision-record-reviewer.md)：把操作者导入的 ADR / RFC 与影响清单分为可回查观察、未验证声明、冲突/缺口和默认未批准的人工动作。
+  - 覆盖本地导入边界、来源 hash 与段落指针、模块、JSON 数据结构、9 步实现顺序与 A01–A10 验收标准；不读取私有文档、不创建 ADR/审批/PR，也不宣告兼容或通过。
+  - 新增[中文短帖](content/2026-12-15-architecture-decision-reviewer.md)；本次为设计文档，未导入真实设计材料、调用模型、创建审批或执行变更。
+
 - 2026-12-14:
   - 为 [AI Feedback-to-Experiment Planner](ideas/ai-feedback-to-experiment-planner.md) 新增[离线记录校验器](docs/feedback-to-experiment-planner-validator.md)、完全合成 fixture 和 10 个验收测试。
   - 强制保留脱敏确认、来源时间窗、主题反证与覆盖未知；拒绝敏感文本、未知引用、未审批实验和无来源的“已验证/提升”结论。
